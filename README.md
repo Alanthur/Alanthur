@@ -3,6 +3,7 @@
 Backend engineer and architect focused on building reliable, scalable systems.
 
 - **9 years** of hands-on experience with **Go**
+- **7 years** of hands-on experience with **Java**
 - **8 years** designing software architectures
 - Deep familiarity with **cloud-native** technologies
 - Strong background in **distributed systems** and **decentralization**
