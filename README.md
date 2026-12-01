@@ -11,4 +11,4 @@ Backend engineer and architect focused on building reliable, scalable systems.
 
 I enjoy exploring how distributed design, cloud-native platforms, and data-intensive systems come together — and applying that thinking to practical engineering problems.
 
-Feel free to browse my repositories or reach out if you'd like to connect.
+Feel free to browse my repositories or reach out if you'd like to connect. You can also find me on Telegram: [@myman3322](https://t.me/myman3322).
